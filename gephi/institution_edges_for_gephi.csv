@@ -1,0 +1,245 @@
+﻿Source,Target,Type,Weight
+Cas,Chinese Academy Of Sciences,Undirected,23
+Guangdong University Of Technology,Nanyang Technological University,Undirected,19
+Nanyang Technological University,University,Undirected,16
+Guangdong University Of Technology,University,Undirected,15
+Chinese Academy Of Sciences,"University Of Chinese Academy Of Sciences, Cas",Undirected,14
+Cas,"University Of Chinese Academy Of Sciences,",Undirected,13
+Chinese Academy Of Sciences,"University Of Chinese Academy Of Sciences,",Undirected,13
+Nanyang Technological,University,Undirected,13
+Nanyang Technological University,Singapore University Of Technology And Design,Undirected,13
+Auburn University,Auburn University System,Undirected,12
+"China, Cas",Chinese Academy Of Sciences,Undirected,12
+"China, Cas",University Of Science And Technology Of,Undirected,12
+Chinese Academy Of Sciences,University Of Science And Technology Of,Undirected,12
+Nanyang Technological University,University Of Waterloo,Undirected,12
+Beijing University Of Posts And Telecommunications,University,Undirected,11
+Nanyang Technological University,Shanghai Jiao Tong University,Undirected,11
+Guangdong,University Of Technology,Undirected,10
+Guangdong University Of Technology,University Of Waterloo,Undirected,10
+Guangdong University Of Technology,Singapore University Of Technology And Design,Undirected,9
+Nanyang Technological University,University Of Technology,Undirected,9
+Shanghai Jiao Tong University,University,Undirected,9
+Beijing Institute Of Technology,University,Undirected,8
+Guangdong,Nanyang Technological University,Undirected,8
+Nanyang Technological University,Sungkyunkwan University (Skku),Undirected,8
+Tsinghua University,University,Undirected,8
+Auburn University System,Nanyang Technological University,Undirected,7
+Nanyang Technological University,University Of Hong Kong,Undirected,7
+Pennsylvania Commonwealth System Of Higher Education (Pcshe),Pennsylvania State University,Undirected,7
+Singapore University Of Technology And Design,University Of Waterloo,Undirected,7
+University,University Of,Undirected,7
+University,University Of Houston,Undirected,7
+University,University Of Waterloo,Undirected,7
+University,Zhejiang University,Undirected,7
+Auburn University,Nanyang Technological University,Undirected,6
+Beihang University,University,Undirected,6
+Beijing University Of Posts And Telecommunications,Nanyang Technological,Undirected,6
+Guangdong University Of Technology,University Of Sydney,Undirected,6
+Huazhong University Of Science And Technology,University,Undirected,6
+Nanjing University Of Aeronautics And Astronautics,Zhejiang University,Undirected,6
+Nanyang Technological University,University Of Sydney,Undirected,6
+State University System Of Florida,University Of Florida,Undirected,6
+Tianjin University,University,Undirected,6
+Auburn University System,Guangdong University Of Technology,Undirected,5
+Auburn University System,University Of Waterloo,Undirected,5
+Beijing Jiaotong University,Nanyang Technological University,Undirected,5
+Chinese Academy Of Sciences,National University Of Singapore,Undirected,5
+Chinese Academy Of Sciences,Technology,Undirected,5
+Chinese Academy Of Sciences,University,Undirected,5
+Guangdong University Of Technology,Nanyang Technological,Undirected,5
+Peking University,Tsinghua University,Undirected,5
+Peking University,University,Undirected,5
+Singapore University Of Technology And Design,University,Undirected,5
+Sun Yat Sen University,University,Undirected,5
+Sungkyunkwan University (Skku),University Of Waterloo,Undirected,5
+University,University Of Hong Kong,Undirected,5
+University Of,University Of Electronic Science And Technology Of China,Undirected,5
+Auburn University,Guangdong University Of Technology,Undirected,4
+Auburn University,Singapore University Of Technology And Design,Undirected,4
+Auburn University,University Of Waterloo,Undirected,4
+Auburn University System,Singapore University Of Technology And Design,Undirected,4
+Auburn University System,University,Undirected,4
+Beijing Jiaotong University,Guangdong University Of Technology,Undirected,4
+Chinese Academy Of Sciences,Peking University,Undirected,4
+Chinese Academy Of Sciences,University Of,Undirected,4
+Chinese University Of Hong Kong,University,Undirected,4
+Guangdong,Singapore University Of Technology And Design,Undirected,4
+Guangdong,Sungkyunkwan University (Skku),Undirected,4
+Guangdong,University Of Hong Kong,Undirected,4
+Guangdong,University Of Waterloo,Undirected,4
+Hangzhou Dianzi University,University,Undirected,4
+Nanjing University,University,Undirected,4
+Nanyang Technological University,Tianjin University,Undirected,4
+Nanyang Technological University,University Of,Undirected,4
+Nanyang Technological University,University Of Houston,Undirected,4
+Northwestern Polytechnical University,University,Undirected,4
+Shenzhen,University,Undirected,4
+Shenzhen University,University,Undirected,4
+Singapore University Of Technology And Design,University Of Technology,Undirected,4
+Sungkyunkwan University (Skku),University,Undirected,4
+Sungkyunkwan University (Skku),University Of Technology,Undirected,4
+Technology,University,Undirected,4
+University,University Of Florida,Undirected,4
+University,University Of Sydney,Undirected,4
+University Of Hong Kong,University Of London,Undirected,4
+University Of Hong Kong,University Of Technology,Undirected,4
+University Of Sydney,University Of Waterloo,Undirected,4
+University Of Technology,University Of Waterloo,Undirected,4
+Alibaba Group,Chinese Academy Of Sciences,Undirected,3
+Alibaba Group,Zhejiang University,Undirected,3
+Auburn University System,University Of Houston,Undirected,3
+Beijing Institute Of Technology,Guangdong University Of Technology,Undirected,3
+Beijing Institute Of Technology,Tsinghua University,Undirected,3
+Beijing Jiaotong University,University,Undirected,3
+Beijing Normal University,University,Undirected,3
+Beijing University Of Posts And Telecommunications,Guangdong University Of Technology,Undirected,3
+Beijing University Of Posts And Telecommunications,Nanyang Technological University,Undirected,3
+Cas,"University Of Chinese Academy Of Sciences, Cas",Undirected,3
+Central South University,Huazhong University Of Science And Technology,Undirected,3
+Chinese Academy Of Sciences,State University Of New York (Suny) System,Undirected,3
+Chinese Academy Of Sciences,Sun Yat Sen University,Undirected,3
+Chinese Academy Of Sciences,Zhejiang University,Undirected,3
+City University Of Hong Kong,University Of,Undirected,3
+City University Of Hong Kong,University Of Hong Kong,Undirected,3
+Communication University Of China,University,Undirected,3
+Fudan University,Tsinghua University,Undirected,3
+Fuzhou University,Nanjing University Of Aeronautics And Astronautics,Undirected,3
+Fuzhou University,University,Undirected,3
+Fuzhou University,Zhejiang University,Undirected,3
+Guangdong University Of Technology,Sun Yat Sen University,Undirected,3
+Guangdong University Of Technology,Sungkyunkwan University (Skku),Undirected,3
+Harbin Institute Of Technology,Shenzhen,Undirected,3
+Harbin Institute Of Technology,Technology,Undirected,3
+Hong Kong University Of Science And Technology,Sun Yat Sen University,Undirected,3
+Hong Kong University Of Science And Technology,University,Undirected,3
+Nanjing University,Southeast University - China,Undirected,3
+Nanyang Technological,University Of Waterloo,Undirected,3
+Nanyang Technological University,Xidian University,Undirected,3
+Pennsylvania Commonwealth System Of Higher Education (Pcshe),University,Undirected,3
+Singapore University Of Technology And Design,Sungkyunkwan University (Skku),Undirected,3
+Singapore University Of Technology And Design,University Of Sydney,Undirected,3
+State University System Of Florida,University Of,Undirected,3
+Tencent,Tsinghua University,Undirected,3
+Tsinghua University,University Of,Undirected,3
+Tsinghua University,University Of Hong Kong,Undirected,3
+Tsinghua University,Zhejiang University,Undirected,3
+University,University Of California System,Undirected,3
+University,University Of Technology,Undirected,3
+"University Of Chinese Academy Of Sciences,","University Of Chinese Academy Of Sciences, Cas",Undirected,3
+University Of Florida,University Of Houston,Undirected,3
+Alibaba Group,"China, Cas",Undirected,2
+Alibaba Group,University Of Science And Technology Of,Undirected,2
+Auburn University,Guangdong,Undirected,2
+Auburn University,University Of Houston,Undirected,2
+Auburn University,University Of Technology,Undirected,2
+Auburn University System,Beijing Institute Of Technology,Undirected,2
+Auburn University System,Guangdong,Undirected,2
+Auburn University System,Sungkyunkwan University (Skku),Undirected,2
+Auburn University System,University Of Technology,Undirected,2
+Beihang University,Beijing Institute Of Technology,Undirected,2
+Beihang University,Central South University,Undirected,2
+Beihang University,Chinese Academy Of Sciences,Undirected,2
+Beihang University,City University Of Hong Kong,Undirected,2
+Beihang University,Peking University,Undirected,2
+Beihang University,Shanghai Jiao Tong University,Undirected,2
+Beihang University,Tsinghua University,Undirected,2
+Beijing Institute Of Technology,Nanyang Technological University,Undirected,2
+Beijing Institute Of Technology,Zhejiang University,Undirected,2
+Beijing Jiaotong University,Peng Cheng Laboratory,Undirected,2
+Beijing Jiaotong University,Singapore University Of Technology And Design,Undirected,2
+Beijing Jiaotong University,University Of Waterloo,Undirected,2
+Beijing Normal University,Hong Kong Polytechnic University,Undirected,2
+Beijing University Of Posts And Telecommunications,Guangzhou University,Undirected,2
+Beijing University Of Posts And Telecommunications,Technology,Undirected,2
+Beijing University Of Posts And Telecommunications,Tianjin University,Undirected,2
+Beijing University Of Posts And Telecommunications,University Of Sydney,Undirected,2
+Beijing University Of Posts And Telecommunications,University Of Waterloo,Undirected,2
+Carnegie Mellon University,University,Undirected,2
+Central South University,Science And Technology,Undirected,2
+"China, Cas",National University Of Singapore,Undirected,2
+Chinese Academy Of Sciences,City University Of Hong Kong,Undirected,2
+Chinese Academy Of Sciences,Hong Kong University Of Science And Technology,Undirected,2
+Chinese Academy Of Sciences,Science And Technology,Undirected,2
+Chinese Academy Of Sciences,Tsinghua University,Undirected,2
+Chinese University Of Hong Kong,Hong Kong University Of Science And Technology,Undirected,2
+Chinese University Of Hong Kong,South China University Of Technology,Undirected,2
+Chinese University Of Hong Kong,Zhejiang University,Undirected,2
+City University Of Hong Kong,Nanyang Technological University,Undirected,2
+Communication University Of China,Telecommunications,Undirected,2
+Fudan University,Microsoft,Undirected,2
+Fudan University,Technology,Undirected,2
+Fudan University,University,Undirected,2
+Guangdong,Shenzhen,Undirected,2
+Guangdong,University,Undirected,2
+Guangdong,University Of,Undirected,2
+Guangdong University Of Technology,Nanjing University Of Aeronautics And Astronautics,Undirected,2
+Guangdong University Of Technology,Technology,Undirected,2
+Guangdong University Of Technology,University Of,Undirected,2
+Guangdong University Of Technology,University Of Hong Kong,Undirected,2
+Guangdong University Of Technology,University Of Houston,Undirected,2
+Guangzhou University,Tsinghua University,Undirected,2
+Guangzhou University,University,Undirected,2
+Harbin Institute Of Technology,Shenzhen University,Undirected,2
+Harbin Institute Of Technology,Sun Yat Sen University,Undirected,2
+Harbin Institute Of Technology,University,Undirected,2
+Hong Kong Polytechnic University,Shanghai Jiao Tong University,Undirected,2
+Hong Kong University Of Science And Technology,Peking University,Undirected,2
+Hong Kong University Of Science And Technology,Science And Technology,Undirected,2
+Hong Kong University Of Science And Technology,Tsinghua University,Undirected,2
+Huazhong University Of Science And Technology,Technology,Undirected,2
+Huazhong University Of Science And Technology,University Of Hong Kong,Undirected,2
+Nanjing University,Nanyang Technological University,Undirected,2
+Nanjing University,Sun Yat Sen University,Undirected,2
+Nanjing University Of Aeronautics And Astronautics,Nanyang Technological,Undirected,2
+Nanjing University Of Aeronautics And Astronautics,Nanyang Technological University,Undirected,2
+Nanjing University Of Aeronautics And Astronautics,University,Undirected,2
+Nanyang Technological University,Shenzhen,Undirected,2
+Nanyang Technological University,Shenzhen University,Undirected,2
+Nanyang Technological University,Tsinghua University,Undirected,2
+Nanyang Technological University,Zhejiang University,Undirected,2
+National University Of Singapore,University,Undirected,2
+National University Of Singapore,University Of,Undirected,2
+National University Of Singapore,University Of Science And Technology Of,Undirected,2
+National University Of Singapore,Zhejiang University,Undirected,2
+Peking University,Peng Cheng Laboratory,Undirected,2
+Peking University,Shanghai Jiao Tong University,Undirected,2
+Peking University,Singapore University Of Technology And Design,Undirected,2
+Peking University,University Of Houston,Undirected,2
+Peking University,Zhejiang University,Undirected,2
+Peng Cheng Laboratory,Shanghai Jiao Tong University,Undirected,2
+Peng Cheng Laboratory,University,Undirected,2
+Pennsylvania Commonwealth System Of Higher Education (Pcshe),Sungkyunkwan University (Skku),Undirected,2
+Pennsylvania State University,Sungkyunkwan University (Skku),Undirected,2
+Science And Technology,University,Undirected,2
+Science And Technology,Zhejiang University,Undirected,2
+Shanghai Jiao Tong University,Tianjin University,Undirected,2
+Shanghai Jiao Tong University,Tsinghua University,Undirected,2
+Shenzhen,Shenzhen University,Undirected,2
+Shenzhen,Sungkyunkwan University (Skku),Undirected,2
+Shenzhen,University Of Technology,Undirected,2
+Shenzhen,University Of Waterloo,Undirected,2
+Shenzhen University,Sun Yat Sen University,Undirected,2
+Shenzhen University,University Of Hong Kong,Undirected,2
+Sichuan University,University,Undirected,2
+Singapore,Tsinghua University,Undirected,2
+Singapore University Of Technology And Design,University Of Houston,Undirected,2
+Southeast University - China,Tsinghua University,Undirected,2
+State University System Of Florida,University,Undirected,2
+Sun Yat Sen University,Technology,Undirected,2
+Sungkyunkwan University (Skku),University Of,Undirected,2
+Sungkyunkwan University (Skku),University Of Houston,Undirected,2
+Technology,Zhejiang University,Undirected,2
+Tencent,University,Undirected,2
+Tongji University,University,Undirected,2
+University,"University Of Chinese Academy Of Sciences, Cas",Undirected,2
+University,University Of London,Undirected,2
+University,Wuhan University,Undirected,2
+University Of,University Of Florida,Undirected,2
+University Of,University Of Hong Kong,Undirected,2
+University Of,University Of Houston,Undirected,2
+University Of,University Of Technology,Undirected,2
+University Of,Zhejiang University,Undirected,2
+University Of Hong Kong,University Of Waterloo,Undirected,2
+University Of Houston,University Of Technology,Undirected,2
+University Of Houston,University Of Waterloo,Undirected,2

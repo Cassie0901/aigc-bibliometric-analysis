@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Raw database exports are intentionally excluded.
+data/raw/*.txt
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.ris
+data/raw/*.bib
+
+# Local CiteSpace/Gephi work files
+*.gephi
+*.viz
+*.log
+
+# Generated lightweight reproduction figures
+figures/reproduced_annual_publications.png
+figures/reproduced_keyword_bursts.png

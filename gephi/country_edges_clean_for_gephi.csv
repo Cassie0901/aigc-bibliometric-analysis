@@ -1,0 +1,203 @@
+﻿Source,Target,Type,Weight
+China,Singapore,Undirected,103
+China,United States,Undirected,96
+China,United Kingdom,Undirected,48
+China,South Korea,Undirected,43
+Canada,China,Undirected,29
+Australia,China,Undirected,25
+Singapore,United States,Undirected,23
+Canada,Singapore,Undirected,21
+Singapore,South Korea,Undirected,17
+United Kingdom,United States,Undirected,17
+South Korea,United States,Undirected,15
+Canada,United States,Undirected,13
+Australia,Singapore,Undirected,11
+China,Sweden,Undirected,10
+Singapore,United Kingdom,Undirected,10
+Australia,United States,Undirected,9
+China,Malaysia,Undirected,9
+China,France,Undirected,8
+China,Japan,Undirected,8
+South Korea,United Kingdom,Undirected,8
+Australia,Canada,Undirected,6
+Canada,South Korea,Undirected,6
+China,Finland,Undirected,6
+China,Saudi Arabia,Undirected,6
+Japan,United Kingdom,Undirected,6
+Australia,United Kingdom,Undirected,5
+China,India,Undirected,5
+China,Taiwan,Undirected,5
+China,United Arab Emirates,Undirected,5
+Germany,United States,Undirected,5
+India,Saudi Arabia,Undirected,5
+United Arab Emirates,United States,Undirected,5
+Australia,South Korea,Undirected,4
+France,Italy,Undirected,4
+France,Spain,Undirected,4
+Israel,United States,Undirected,4
+Italy,Spain,Undirected,4
+Saudi Arabia,United States,Undirected,4
+Australia,India,Undirected,3
+Canada,United Kingdom,Undirected,3
+China,Germany,Undirected,3
+China,Ireland,Undirected,3
+Egypt,Saudi Arabia,Undirected,3
+Finland,United Kingdom,Undirected,3
+France,United Arab Emirates,Undirected,3
+France,United States,Undirected,3
+India,United Kingdom,Undirected,3
+India,United States,Undirected,3
+Norway,United States,Undirected,3
+Pakistan,Saudi Arabia,Undirected,3
+Taiwan,United States,Undirected,3
+Austria,Spain,Undirected,2
+Bangladesh,Canada,Undirected,2
+Bangladesh,China,Undirected,2
+Belgium,France,Undirected,2
+Belgium,Italy,Undirected,2
+Belgium,Spain,Undirected,2
+Brazil,Portugal,Undirected,2
+Canada,Germany,Undirected,2
+China,Italy,Undirected,2
+China,New Zealand,Undirected,2
+China,Russia,Undirected,2
+China,Spain,Undirected,2
+China,Ukraine,Undirected,2
+Germany,Italy,Undirected,2
+Germany,Japan,Undirected,2
+Germany,Netherlands,Undirected,2
+Germany,United Kingdom,Undirected,2
+India,Pakistan,Undirected,2
+India,United Arab Emirates,Undirected,2
+Italy,United States,Undirected,2
+Japan,South Korea,Undirected,2
+Malaysia,United States,Undirected,2
+New Zealand,United Kingdom,Undirected,2
+Singapore,United Arab Emirates,Undirected,2
+Spain,United Kingdom,Undirected,2
+Spain,United States,Undirected,2
+Turkey,United States,Undirected,2
+Algeria,Australia,Undirected,1
+Algeria,Canada,Undirected,1
+Algeria,China,Undirected,1
+Algeria,Malaysia,Undirected,1
+Algeria,Singapore,Undirected,1
+Algeria,South Korea,Undirected,1
+Algeria,United Arab Emirates,Undirected,1
+Algeria,United States,Undirected,1
+Australia,Belgium,Undirected,1
+Australia,Brazil,Undirected,1
+Australia,France,Undirected,1
+Australia,Germany,Undirected,1
+Australia,Israel,Undirected,1
+Australia,Japan,Undirected,1
+Australia,Jordan,Undirected,1
+Australia,Malaysia,Undirected,1
+Australia,Pakistan,Undirected,1
+Australia,Portugal,Undirected,1
+Australia,Saudi Arabia,Undirected,1
+Australia,Sweden,Undirected,1
+Australia,Switzerland,Undirected,1
+Australia,Vietnam,Undirected,1
+Austria,Israel,Undirected,1
+Austria,Italy,Undirected,1
+Austria,Portugal,Undirected,1
+Bangladesh,Malaysia,Undirected,1
+Bangladesh,United States,Undirected,1
+Belgium,Brazil,Undirected,1
+Belgium,Portugal,Undirected,1
+Brazil,France,Undirected,1
+Brazil,Iran,Undirected,1
+Brazil,Italy,Undirected,1
+Brazil,Spain,Undirected,1
+Brazil,United States,Undirected,1
+Canada,Finland,Undirected,1
+Canada,Japan,Undirected,1
+Canada,United Arab Emirates,Undirected,1
+China,Denmark,Undirected,1
+China,Pakistan,Undirected,1
+China,Poland,Undirected,1
+China,Switzerland,Undirected,1
+China,Turkey,Undirected,1
+Czech Republic,United States,Undirected,1
+Denmark,Singapore,Undirected,1
+Denmark,Spain,Undirected,1
+Denmark,United Kingdom,Undirected,1
+Denmark,United States,Undirected,1
+Egypt,India,Undirected,1
+Egypt,United States,Undirected,1
+Finland,Japan,Undirected,1
+Finland,Poland,Undirected,1
+Finland,Singapore,Undirected,1
+Finland,United States,Undirected,1
+France,Germany,Undirected,1
+France,Ireland,Undirected,1
+France,Israel,Undirected,1
+France,Japan,Undirected,1
+France,Portugal,Undirected,1
+France,Russia,Undirected,1
+France,Singapore,Undirected,1
+France,South Korea,Undirected,1
+France,United Kingdom,Undirected,1
+Germany,Jordan,Undirected,1
+Germany,Singapore,Undirected,1
+Germany,Sweden,Undirected,1
+Greece,Netherlands,Undirected,1
+Greece,United States,Undirected,1
+India,Ireland,Undirected,1
+India,Italy,Undirected,1
+India,Jordan,Undirected,1
+India,Norway,Undirected,1
+India,Singapore,Undirected,1
+India,South Korea,Undirected,1
+India,Turkey,Undirected,1
+Iran,Netherlands,Undirected,1
+Iran,United States,Undirected,1
+Ireland,South Korea,Undirected,1
+Ireland,United Kingdom,Undirected,1
+Ireland,United States,Undirected,1
+Israel,Italy,Undirected,1
+Israel,Portugal,Undirected,1
+Israel,Spain,Undirected,1
+Italy,Mexico,Undirected,1
+Italy,Portugal,Undirected,1
+Italy,Saudi Arabia,Undirected,1
+Italy,Turkey,Undirected,1
+Japan,Norway,Undirected,1
+Japan,Singapore,Undirected,1
+Japan,Sweden,Undirected,1
+Japan,United States,Undirected,1
+Japan,Vietnam,Undirected,1
+Jordan,Pakistan,Undirected,1
+Jordan,Sweden,Undirected,1
+Jordan,United Arab Emirates,Undirected,1
+Malaysia,Pakistan,Undirected,1
+Malaysia,Russia,Undirected,1
+Malaysia,Singapore,Undirected,1
+Malaysia,Taiwan,Undirected,1
+Mexico,United Kingdom,Undirected,1
+Mexico,United States,Undirected,1
+Netherlands,United States,Undirected,1
+Norway,South Korea,Undirected,1
+Norway,United Arab Emirates,Undirected,1
+Pakistan,Romania,Undirected,1
+Pakistan,Russia,Undirected,1
+Pakistan,South Korea,Undirected,1
+Pakistan,United Arab Emirates,Undirected,1
+Pakistan,United States,Undirected,1
+Poland,Ukraine,Undirected,1
+Portugal,Spain,Undirected,1
+Saudi Arabia,South Korea,Undirected,1
+Saudi Arabia,Sweden,Undirected,1
+Saudi Arabia,United Arab Emirates,Undirected,1
+Saudi Arabia,United Kingdom,Undirected,1
+Singapore,Spain,Undirected,1
+Singapore,Sweden,Undirected,1
+South Korea,United Arab Emirates,Undirected,1
+Spain,Turkey,Undirected,1
+Spain,United Arab Emirates,Undirected,1
+Sweden,United Kingdom,Undirected,1
+Switzerland,United Kingdom,Undirected,1
+Switzerland,United States,Undirected,1
+United Arab Emirates,United Kingdom,Undirected,1
+United States,Vietnam,Undirected,1
